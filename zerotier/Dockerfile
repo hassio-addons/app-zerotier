@@ -14,7 +14,7 @@ RUN \
         cargo=1.96.1-r0 \
         git=2.54.1-r0 \
         linux-headers=7.0.0-r1 \
-        openssl-dev=3.5.9-r1 \
+        openssl-dev=3.5.10-r0 \
         pkgconf=2.5.1-r0 \
     \
     && apk add --no-cache \
