@@ -1,4 +1,4 @@
-ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.0
+ARG BUILD_FROM=ghcr.io/hassio-addons/base:22.0.1
 # hadolint ignore=DL3006
 FROM ${BUILD_FROM}
 
@@ -11,15 +11,15 @@ ARG ZERO_TIER_ONE_VERSION="1.16.2"
 RUN \
     apk add --no-cache --virtual .build-dependencies \
         build-base=0.5-r4 \
-        cargo=1.96.1-r0 \
-        git=2.54.1-r0 \
-        linux-headers=7.0.0-r1 \
+        cargo=1.100.1-r0 \
+        git=2.56.1-r0 \
+        linux-headers=7.2.1-r0 \
         openssl-dev=3.5.10-r0 \
-        pkgconf=2.5.1-r0 \
+        pkgconf=3.0.11-r0 \
     \
     && apk add --no-cache \
-        libgcc=15.2.0-r5 \
-        libstdc++=15.2.0-r5 \
+        libgcc=15.2.0-r9 \
+        libstdc++=15.2.0-r9 \
     \
     && git clone --branch "${ZERO_TIER_ONE_VERSION}" --depth=1 \
         "https://github.com/zerotier/ZeroTierOne.git" /tmp/zerotier \

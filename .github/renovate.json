@@ -8,7 +8,7 @@
   "commitMessageTopic": "{{depName}}",
   "customDatasources": {
     "alpine": {
-      "defaultRegistryUrlTemplate": "https://dl-cdn.alpinelinux.org/alpine/v3.24/main/x86_64/",
+      "defaultRegistryUrlTemplate": "https://dl-cdn.alpinelinux.org/alpine/v3.25/main/x86_64/",
       "format": "html"
     }
   },
@@ -32,7 +32,7 @@
       ],
       "versioningTemplate": "loose",
       "datasourceTemplate": "custom.alpine",
-      "depNameTemplate": "alpine_3_24/{{package}}",
+      "depNameTemplate": "alpine_3_25/{{package}}",
       "extractVersionTemplate": "^{{{replace '\\.' '\\.' (replace '\\+' '%2B' package)}}}-(?<version>\\d.*)\\.apk$"
     },
     {
