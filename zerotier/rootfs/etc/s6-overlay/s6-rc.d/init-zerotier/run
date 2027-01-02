@@ -12,7 +12,7 @@ declare token
 
 # Generate identity if it does not exist
 if ! bashio::fs.file_exists "${private}" \
-    || ! bashio::fs.file_exists "${public}";
+    || ! bashio::fs.file_exists "${public}"
 then
     bashio::log.info "Generating identity files..."
 
@@ -61,7 +61,7 @@ if bashio::config.has_value 'networks'; then
         ln -s \
             "/data/network.${network}.conf" \
             "/var/lib/zerotier-one/networks.d/${network}.conf" \
-                || bashio::exit.nok "Could not create network file"
+            || bashio::exit.nok "Could not create network file"
     done <<< "$(bashio::config 'networks')"
 
 fi
